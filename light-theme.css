@@ -2,10 +2,10 @@
 :root{color:#17365f;background:#f8fbff;color-scheme:light}
 body{background:#f8fbff;color:#17365f}
 .sidebar{background:#fff;border-right:1px solid #dce6f2}
-.sidebar .brand.brand-ggf{flex-direction:row;align-items:center;gap:8px;padding:0 4px 22px}
-.sidebar .official-logo{width:104px;min-width:104px;padding:4px;border:1px solid #dbe5f1;background:#fff;box-shadow:none;border-radius:7px}
+.sidebar .brand.brand-ggf{flex-direction:row;align-items:center;gap:5px;margin:0 2px 17px;padding:8px 7px;background:#f5f9ff;border:1px solid #e2ebf6;border-radius:11px}
+.sidebar .official-logo{width:91px;min-width:91px;padding:0;border:0;background:transparent;box-shadow:none;border-radius:0}
 .sidebar .brand-ggf .brand-copy{flex:1;min-width:0;padding:0}
-.sidebar .brand-ggf .brand-copy strong{font-size:17px;letter-spacing:-.9px;color:#0d3485;white-space:nowrap}
+.sidebar .brand-ggf .brand-copy strong{font-size:16px;letter-spacing:-.8px;color:#0d3485;white-space:nowrap}
 .sidebar .brand-ggf .brand-copy strong span{color:#0d3485}
 .sidebar .brand-ggf .brand-copy small{font-size:8px;font-weight:800;letter-spacing:.35px;line-height:1.5;color:#56739b;margin-top:5px}
 .sidebar .brand-ggf:after{display:none}
@@ -69,8 +69,8 @@ dialog::backdrop{background:#0b2f5d75}
 .wheel-record{border-color:#dbe5f1}.wheel-record p{color:#526c8d}.wheel-record small{color:#8296af}
 @media(max-width:700px){
  .sidebar{background:#fff;border-bottom:1px solid #dce7f2}
- .sidebar .brand.brand-ggf{padding:0 5px 10px;gap:12px}
- .sidebar .official-logo{width:119px;min-width:119px}
- .sidebar .brand-ggf .brand-copy strong{font-size:20px}
+ .sidebar .brand.brand-ggf{padding:8px;gap:8px;margin:0 2px 12px}
+ .sidebar .official-logo{width:91px;min-width:91px}
+ .sidebar .brand-ggf .brand-copy strong{font-size:17px}
  .sidebar .brand-ggf .brand-copy small{font-size:9px}
 }
